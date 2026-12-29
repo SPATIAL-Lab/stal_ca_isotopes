@@ -14,7 +14,7 @@ code/
   data_processing/          posterior summaries
   pcp_removal/              PCP correction of d18O and d13C
 output_primary/             posterior summaries and PCP-corrected d18O/d13C
-  psm_runs/                 run metadata; jagsUI output
+  psm_runs/                 folder for run metadata; jagsUI output (access large files on [Zenodo](https://bit.ly/4khP5ju)
 plotting/                   figure scripts
   figures/                  figures
 ```
