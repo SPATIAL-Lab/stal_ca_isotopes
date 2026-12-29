@@ -94,6 +94,8 @@ Springer, K. B., Manker, C. R., & Pigati, J. S. (2015). Dynamic response of dese
 
 Svensson, A., Andersen, K. K., Bigler, M., Clausen, H. B., Dahl-Jensen, D., Davies, S. M., Johnsen, S. J., Muscheler, R., Rasmussen, S. O., Röthlisberger, R., Steffensen, J. P., & Vinther, B. M. (2006). The Greenland Ice Core Chronology 2005, 15-42 ka. Part 2: Comparison to other records. Quaternary Science Reviews, 25(23-24), 3258-3267. https://doi.org/10.1016/j.quascirev.2006.08.003
 
+## License
+
 Shield: [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
 This work is licensed under a
