@@ -1,0 +1,4 @@
+.Rproj.user
+.Rhistory
+.RData
+output_primary/psm_runs/*_jags_out.rds
